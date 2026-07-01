@@ -1,0 +1,56 @@
+# macOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# Vim
+
+*.swp
+*.swo
+*~
+
+# VS Code
+
+.vscode/
+
+# JetBrains IDEs
+
+.idea/
+*.iml
+
+# Temporary files
+
+*.tmp
+*.temp
+*.log
+
+# Local test files
+
+*.pdf
+*.ps
+*.spl
+
+# Local scripts
+
+.env
+.env.*
+
+# Docker
+
+docker-compose.override.yml
+
+# Build artifacts
+
+dist/
+build/
+
+# Archives
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
